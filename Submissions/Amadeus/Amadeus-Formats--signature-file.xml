@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FFSignatureFile xmlns="http://www.nationalarchives.gov.uk/pronom/SignatureFile" Version="1793845473" DateCreated="2026-11-05T02:24:33+00:00">
+  <InternalSignatureCollection>
+  
+    <InternalSignature ID="1" Specificity="Specific">
+  <ByteSequence Reference="BOFoffset">
+    <SubSequence MinFragLength="0" Position="1" SubSeqMaxOffset="0" SubSeqMinOffset="0">
+      <Sequence>5A584159</Sequence>
+      <DefaultShift>5</DefaultShift>
+      <Shift Byte="5A">4</Shift>
+      <Shift Byte="58">3</Shift>
+      <Shift Byte="41">2</Shift>
+      <Shift Byte="59">1</Shift>
+      <RightFragment MaxOffset="0" MinOffset="0" Position="1">414D4144</RightFragment>
+      <RightFragment MaxOffset="0" MinOffset="0" Position="1">454D554C</RightFragment>
+    </SubSequence>
+  </ByteSequence>
+</InternalSignature>
+  
+  <InternalSignature ID="2" Specificity="Specific">
+  <ByteSequence Reference="BOFoffset">
+    <SubSequence MinFragLength="0" Position="1" SubSeqMaxOffset="0" SubSeqMinOffset="0">
+      <Sequence>616D6164</Sequence>
+      <DefaultShift>5</DefaultShift>
+      <Shift Byte="61">2</Shift>
+      <Shift Byte="6D">3</Shift>
+      <Shift Byte="64">1</Shift>
+    </SubSequence>
+  </ByteSequence>
+</InternalSignature>
+
+</InternalSignatureCollection>
+<FileFormatCollection>
+
+  <FileFormat ID="1" Name="AY Amadeus chiptune format" PUID="THORdev/1">
+    <InternalSignatureID>1</InternalSignatureID>
+    <Extension>amad</Extension>
+  </FileFormat>
+
+  <FileFormat ID="2" Name="Amadeus Pro Document" PUID="THORdev/2">
+    <InternalSignatureID>2</InternalSignatureID>
+    <Extension>amad</Extension>
+  </FileFormat>
+  
+</FileFormatCollection></FFSignatureFile>
