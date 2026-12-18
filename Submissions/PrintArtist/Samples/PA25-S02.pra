@@ -1,0 +1,377 @@
+<PADocumentRoot Version="24.0.0.0">
+	<SummaryInfo>
+		<stream Index="512">/9j/4AAQSkZJRgABAAEAlgCWAAD//gAfTEVBRCBUZWNobm9sb2dpZXMgSW5jLiBWMS4wMQD/2wCEAAQEBAcFBwwHBwwMCAgIDAwLCwsLDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwBBQcHCQcJCwcHCwwLCQsMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDP/EAaIAAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKCwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+foRAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/AABEIAgACAAMBEQACEQEDEQH/2gAMAwEAAhEDEQA/APv6gAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAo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AUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQAUAFABQB//2Q==</stream>
+		<stream Index="256">/9j/4AAQSkZJRgABAAEAlgCWAAD//gAfTEVBRCBUZWNobm9sb2dpZXMgSW5jLiBWMS4wMQD/2wCEAAQEBAcFBwwHBwwMCAgIDAwLCwsLDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwBBQcHCQcJCwcHCwwLCQsMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDP/EAaIAAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKCwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+foRAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/AABEIAQABAAMBEQACEQEDEQH/2gAMAwEAAhEDEQA/APv6gAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKAOU8ZeJ5PDVj9tjs7zVWDqn2ewi86fDZ+fZuX5Fx8xzxkUAeJp+0ir3racuga+b2KMTPbizTzliY7VkaPztwQtwGIwTxmgD3fwtrr67p0V+9tc6a0+/NteR+VcR7ZHT94mTt3Bd68nKMp70AdBQAUAc9YeKLHUL+80y3cyXWkiD7UoVgIzcI0sShiAGYxrvO3IAZQTuyAAJ4T8QjxFpkGprDPZC5UsILpPLnjwzLiRMnaTtyBk8EGgDoqACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgD550f8A5KzqH/YDtv8A0pFAHHar4/k8T6/qNnJ4it/COnaLObKGLzbKO6uriMfv55DdNuEEcn7tFQbZMHJDKcgBb/GXWD4H1i7glg1LV/D1x9j+32ypJBPC0kQTUVjjLRnbBI8jouYw0RJGzcoAN74e3mp3mo2t1oviOLxTpsgf+0re5FvHPECmY5oEijE0JEmAYZVVdpwTnBUAofDHQL+28e+JJX1CeZLWSx82No4Atz51izQ+YVQFfsqkJF5ZXcFBk3HJoAwpviJ4ofwL4a1CyuQdX1rVLezlmmjjKSic3qASoFACBkiZvL2MQmAwycgHYQy+JfBHizSbC+1WTXbDxD9rhmS4t4YWgnt4POWSAwgbUc/KY87VXP3iVKgDdPbxF8R9U1O4stVm0LTNGvZdNs47WKF2muLYL59xcmVW8yIyMAkQ2qycZUhmcA6b4D+INb1nT9R/t+UT39jrF7ZsUULGggWAbIwAP3YcuU3ZbB5JoA9xoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKAPENL0C+i+JV7qjQuthLo9vAlwR+7aVbgM0Yb+8F5I9KAPNp/D//AAg2v6pJqGgSeJdM1q6bULW5s7KC9uIJpgPtFvNHKQ8cfmDdG4bYAc8lnCAHXaJaeLbTwte31hp1hpeq3FwZ7PTEgij/ANDVlxBcvGVja6eHzNrHAUlFYKSwQA89Tw8nijxHpV/oXh698L3mn3sd1qV9cW6WMTW6K3nWyLE+26a5JCeYIw2373yO+0A9J8Pw6nonxA1lJbG5ksPEC2UtvfxqGto/sli0ciTtn5GeQbIx1JwcbWBoA4LTfBWsx+D/AAhZNazLc6ZrdjcXcRQ77eGOS8LySD+FFDoSe24etAHrPxC0O9vvFPhy7toXlt7C5vnuZFGVhWS02IXPYM/yj1NAHGaXJr3w41TVLWz0u413TNYvptRs5bOSEGG4uQvn21yJXXyUWRQVl+ZQpzhiSqAF/wDZse8k0zVpNQCreSeINSacRndGJT5HmiNv4kEgYKe4AoA+i6ACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoA8O1P4RajDqV3f+HdZuNCj1eTzr23W2t7qN5ioV5oTMA1vJIAC7KWJbkYAVVAPQ/A/guy8G6XHpViXeOMu7yytvlmlkYvLNK+Bud2JJOAAMKAAAKAOuoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgD/9k=</stream>
+		<stream Index="128">/9j/4AAQSkZJRgABAAEAlgCWAAD//gAfTEVBRCBUZWNobm9sb2dpZXMgSW5jLiBWMS4wMQD/2wCEAAQEBAcFBwwHBwwMCAgIDAwLCwsLDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwBBQcHCQcJCwcHCwwLCQsMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDP/EAaIAAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKCwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+foRAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/AABEIAIAAgAMBEQACEQEDEQH/2gAMAwEAAhEDEQA/APv6gAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKAKl9DLNA8cEht5XUhJQquUY9G2N8rY9G4PegDw3SfG1/owkm1e7bUme+vNOtrVYrK13NbOxM7zySQRoFiibcHkClnVUVnKCgDqbP4taffXNtbWcM9w17FFOdrWytEks8tscxtcCScwSwyi5+yrOsKLvLMGTcAY9n8UpYYDealBNEIjrI+zwpC5kSx1W3sY2DCdiJVEyxlMhZX86QbUWHzADoU+JAcm2Wxuzqa3LWpsd1r5oKW0d40pl+0m28oW80R3ecT5jrFt3ZwAdf4a16LX9Ph1GFJIY7lSwjlAWRcMVIcKzAMCDkBjj1oA3KACgAoAKACgAoAKACgAoAKACgDzW/+GttcRjy5niuI765v4pWjhlCvd7xNE0UqMjxFZDgEB1ZUcOCvIBTvvhVBepbQy3U8lvaCAskkdu7NJBObgTROYQbSWVztla28sGMIsaxlFYAEsnwut5A6PcTMjvfsg2xjy11C/ttRlQEICwS4tz5ZbLBJWVi21SACn4r8I3NvcnVNLW5lvJrz7QzWslms0KmwismWOO+AtpopFt4zIskiOjkSxl/L8tgDrvAWiXGh6HaWF0d1xBEBKd2/94xLuN+FDkMxBcKoYjcAM4oA6+gAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKACgAoAKAP/2Q==</stream>
+	</SummaryInfo>
+	<SearchText xml:space="preserve">testing</SearchText>
+	<CardInfo>
+		<PaperStockInfo>
+			<PartNO xml:space="preserve"></PartNO>
+			<Description xml:space="preserve"></Description>
+			<Vendor xml:space="preserve"></Vendor>
+		</PaperStockInfo>
+	</CardInfo>
+	<ID_PA2007_FILEHDR Index="0" Type="ID_FILE_HEADER">
+		<ObjGUID xml:space="preserve">11111111-1111-1111-1111-000000000014</ObjGUID>
+		<Property>
+			<PropCount>8</PropCount>
+			<characterset Type="Long">1</characterset>
+			<creationdate Type="Short">0</creationdate>
+			<docinternaldescription Type="String" xml:space="preserve">Type=singlepage,Subtype=scrapbook</docinternaldescription>
+			<language Type="Long">0</language>
+			<majorversion Type="Short">18</majorversion>
+			<minorversion Type="Short">0</minorversion>
+			<modificationdate Type="Short">0</modificationdate>
+			<userdocument Type="Bool">true</userdocument>
+		</Property>
+		<Aggregations>
+			<ID_CONTENT Index="2">
+				<ObjGUID xml:space="preserve">C2DDA6A1-EA07-4ed4-81D7-7BFA60386C30</ObjGUID>
+				<Property>
+					<PropCount>3</PropCount>
+					<subtype Type="Long">102</subtype>
+					<tab_list Type="ULongList">
+						<ULongListSize>0x00000000</ULongListSize>
+					</tab_list>
+					<tab_repeat Type="Long">5000</tab_repeat>
+				</Property>
+				<Aggregations/>
+				<Associations/>
+			</ID_CONTENT>
+			<ID_DOCUMENT Index="1">
+				<ObjGUID xml:space="preserve">5ACEB331-27AC-4470-AECA-274DA7D31371</ObjGUID>
+				<Property>
+					<PropCount>51</PropCount>
+					<author Type="String" xml:space="preserve"></author>
+					<comments Type="String" xml:space="preserve"></comments>
+					<convertable Type="Bool">false</convertable>
+					<copyright Type="String" xml:space="preserve"></copyright>
+					<currentPaperCode Type="Long">0</currentPaperCode>
+					<doctraversal Type="String" xml:space="preserve">59485748-DC0D-11d2-A555-4A4553555300</doctraversal>
+					<documentunits Type="Short">10000</documentunits>
+					<editabledimensions Type="Bool">true</editabledimensions>
+					<horizontalfaceadj Type="Long">0</horizontalfaceadj>
+					<horizontalfaceadjevery Type="Short">0</horizontalfaceadjevery>
+					<horizontalfacespace Type="Long">0</horizontalfacespace>
+					<isdoublesided Type="Bool">false</isdoublesided>
+					<maxcanvas Type="Short">255</maxcanvas>
+					<measurementsystem Type="Short">0</measurementsystem>
+					<mincanvas Type="Short">1</mincanvas>
+					<numfaceacross Type="Short">1</numfaceacross>
+					<numfacedown Type="Short">1</numfacedown>
+					<numfolds Type="Short">0</numfolds>
+					<numpercanvas Type="Short">1</numpercanvas>
+					<originalPaperCode Type="Long">0</originalPaperCode>
+					<pagenumalignment Type="Short">2</pagenumalignment>
+					<pagenumplacement Type="Short">0</pagenumplacement>
+					<printcollate Type="Bool">false</printcollate>
+					<printcoloringbook Type="Bool">false</printcoloringbook>
+					<printendingpage Type="Int">-1</printendingpage>
+					<printersettings Type="Long">0</printersettings>
+					<printfittopage Type="Bool">false</printfittopage>
+					<printheight Type="Long">110000</printheight>
+					<printmirrorimage Type="Bool">false</printmirrorimage>
+					<printnooverlap Type="Bool">false</printnooverlap>
+					<printnumbercopies Type="Int">1</printnumbercopies>
+					<printorientationisportrait Type="Bool">true</printorientationisportrait>
+					<printpercentzoom Type="Float">100.000000</printpercentzoom>
+					<printprintcropmarks Type="Bool">false</printprintcropmarks>
+					<printprintername Type="String" xml:space="preserve"></printprintername>
+					<printrotation Type="Bool">false</printrotation>
+					<printstartingpage Type="Int">-1</printstartingpage>
+					<printtile Type="Bool">false</printtile>
+					<printwidth Type="Long">85000</printwidth>
+					<regularfaces Type="Bool">true</regularfaces>
+					<secondaryfold Type="Bool">false</secondaryfold>
+					<singlefaceacross Type="Short">1</singlefaceacross>
+					<singlefacedown Type="Short">1</singlefacedown>
+					<singleinside Type="Bool">false</singleinside>
+					<subtype Type="Long">101</subtype>
+					<templatedata1 Type="Short">0</templatedata1>
+					<templateid Type="String" xml:space="preserve">83F911F0-4786-11d2-A9E0-00104B369074</templateid>
+					<universe Type="String" xml:space="preserve">00000000-0000-0000-0000-000000000000</universe>
+					<verticalfaceadj Type="Long">0</verticalfaceadj>
+					<verticalfaceadjevery Type="Short">0</verticalfaceadjevery>
+					<verticalfacespace Type="Long">0</verticalfacespace>
+				</Property>
+				<Aggregations>
+					<ID_CANVAS Index="0">
+						<ObjGUID xml:space="preserve">E12F7BFC-73F8-484e-815F-400D0A149273</ObjGUID>
+						<Property>
+							<PropCount>9</PropCount>
+							<bottommargin Type="Long">0</bottommargin>
+							<height Type="Long">120000</height>
+							<leftmargin Type="Long">0</leftmargin>
+							<rightmargin Type="Long">0</rightmargin>
+							<subtype Type="Long">0</subtype>
+							<topmargin Type="Long">0</topmargin>
+							<width Type="Long">120000</width>
+							<xpos Type="Long">0</xpos>
+							<ypos Type="Long">0</ypos>
+						</Property>
+						<Aggregations>
+							<ID_FACE Index="0">
+								<Aggregations>
+									<ID_LAYER Index="0">
+										<ObjGUID xml:space="preserve">CDE86E9A-435F-4015-92FA-50712DB2F4B8</ObjGUID>
+										<Property>
+											<PropCount>7</PropCount>
+											<deleteable Type="Bool">true</deleteable>
+											<locked Type="Bool">false</locked>
+											<name Type="String" xml:space="preserve">layer</name>
+											<printable Type="Bool">true</printable>
+											<subtype Type="Long">0</subtype>
+											<unlockable Type="Bool">true</unlockable>
+											<visible Type="Bool">true</visible>
+										</Property>
+										<Aggregations/>
+										<Associations/>
+									</ID_LAYER>
+								</Aggregations>
+								<ObjGUID xml:space="preserve">E029030F-329F-43a1-84B0-C46CF7788EFB</ObjGUID>
+								<Property>
+									<PropCount>10</PropCount>
+									<backgroundcolor Type="Color" xml:space="preserve">0xFFFFFFFF</backgroundcolor>
+									<bordercolor Type="Color" xml:space="preserve">0x0000FFFF</bordercolor>
+									<height Type="Long">120000</height>
+									<resourceid Type="Long">0</resourceid>
+									<rotationangle Type="Float">0.000000</rotationangle>
+									<subtype Type="Long">0</subtype>
+									<travid Type="Long">0</travid>
+									<width Type="Long">120000</width>
+									<xpos Type="Long">0</xpos>
+									<ypos Type="Long">0</ypos>
+								</Property>
+								<Associations/>
+							</ID_FACE>
+						</Aggregations>
+						<Associations/>
+					</ID_CANVAS>
+				</Aggregations>
+				<Associations/>
+			</ID_DOCUMENT>
+			<ID_DOCUMENT Index="0">
+				<ObjGUID xml:space="preserve">68EC6E44-E19A-4571-86F1-D66007C38316</ObjGUID>
+				<Property>
+					<PropCount>51</PropCount>
+					<author Type="String" xml:space="preserve"></author>
+					<comments Type="String" xml:space="preserve"></comments>
+					<convertable Type="Bool">false</convertable>
+					<copyright Type="String" xml:space="preserve"></copyright>
+					<currentPaperCode Type="Long">0</currentPaperCode>
+					<doctraversal Type="String" xml:space="preserve">59485748-DC0D-11d2-A555-4A4553555300</doctraversal>
+					<documentunits Type="Short">10000</documentunits>
+					<editabledimensions Type="Bool">true</editabledimensions>
+					<horizontalfaceadj Type="Long">0</horizontalfaceadj>
+					<horizontalfaceadjevery Type="Short">0</horizontalfaceadjevery>
+					<horizontalfacespace Type="Long">0</horizontalfacespace>
+					<isdoublesided Type="Bool">false</isdoublesided>
+					<maxcanvas Type="Short">255</maxcanvas>
+					<measurementsystem Type="Short">0</measurementsystem>
+					<mincanvas Type="Short">1</mincanvas>
+					<numfaceacross Type="Short">1</numfaceacross>
+					<numfacedown Type="Short">1</numfacedown>
+					<numfolds Type="Short">0</numfolds>
+					<numpercanvas Type="Short">1</numpercanvas>
+					<originalPaperCode Type="Long">0</originalPaperCode>
+					<pagenumalignment Type="Short">2</pagenumalignment>
+					<pagenumplacement Type="Short">0</pagenumplacement>
+					<printcollate Type="Bool">false</printcollate>
+					<printcoloringbook Type="Bool">false</printcoloringbook>
+					<printendingpage Type="Int">-1</printendingpage>
+					<printersettings Type="Long">0</printersettings>
+					<printfittopage Type="Bool">false</printfittopage>
+					<printheight Type="Long">110000</printheight>
+					<printmirrorimage Type="Bool">false</printmirrorimage>
+					<printnooverlap Type="Bool">false</printnooverlap>
+					<printnumbercopies Type="Int">1</printnumbercopies>
+					<printorientationisportrait Type="Bool">true</printorientationisportrait>
+					<printpercentzoom Type="Float">100.000000</printpercentzoom>
+					<printprintcropmarks Type="Bool">false</printprintcropmarks>
+					<printprintername Type="String" xml:space="preserve"></printprintername>
+					<printrotation Type="Bool">false</printrotation>
+					<printstartingpage Type="Int">-1</printstartingpage>
+					<printtile Type="Bool">false</printtile>
+					<printwidth Type="Long">85000</printwidth>
+					<regularfaces Type="Bool">true</regularfaces>
+					<secondaryfold Type="Bool">false</secondaryfold>
+					<singlefaceacross Type="Short">1</singlefaceacross>
+					<singlefacedown Type="Short">1</singlefacedown>
+					<singleinside Type="Bool">false</singleinside>
+					<subtype Type="Long">100</subtype>
+					<templatedata1 Type="Short">0</templatedata1>
+					<templateid Type="String" xml:space="preserve">83F911F0-4786-11d2-A9E0-00104B369074</templateid>
+					<universe Type="String" xml:space="preserve">00000000-0000-0000-0000-000000000000</universe>
+					<verticalfaceadj Type="Long">0</verticalfaceadj>
+					<verticalfaceadjevery Type="Short">0</verticalfaceadjevery>
+					<verticalfacespace Type="Long">0</verticalfacespace>
+				</Property>
+				<Aggregations>
+					<ID_CANVAS Index="0">
+						<ObjGUID xml:space="preserve">7147593B-B243-4a53-8987-F66AE1A6F02E</ObjGUID>
+						<Property>
+							<PropCount>9</PropCount>
+							<bottommargin Type="Long">0</bottommargin>
+							<height Type="Long">120000</height>
+							<leftmargin Type="Long">0</leftmargin>
+							<rightmargin Type="Long">0</rightmargin>
+							<subtype Type="Long">0</subtype>
+							<topmargin Type="Long">0</topmargin>
+							<width Type="Long">120000</width>
+							<xpos Type="Long">0</xpos>
+							<ypos Type="Long">0</ypos>
+						</Property>
+						<Aggregations>
+							<ID_FACE Index="0">
+								<Aggregations>
+									<ID_LAYER Index="0">
+										<ObjGUID xml:space="preserve">B4BA5A0B-94AA-4eca-9684-AC98FE703E01</ObjGUID>
+										<Property>
+											<PropCount>7</PropCount>
+											<deleteable Type="Bool">true</deleteable>
+											<locked Type="Bool">false</locked>
+											<name Type="String" xml:space="preserve">layer</name>
+											<printable Type="Bool">true</printable>
+											<subtype Type="Long">0</subtype>
+											<unlockable Type="Bool">true</unlockable>
+											<visible Type="Bool">true</visible>
+										</Property>
+										<Aggregations>
+											<ID_SITE Index="0">
+												<ObjGUID xml:space="preserve">CFF6C329-7176-496c-8959-6A68ABDCD196</ObjGUID>
+												<Property>
+													<PropCount>53</PropCount>
+													<backgroundcolor Type="Color" xml:space="preserve">0x7D7D7DFF</backgroundcolor>
+													<bordercolor Type="Color" xml:space="preserve">0xFFFFFFFF</bordercolor>
+													<calendarobjecttype Type="Short">0</calendarobjecttype>
+													<canskew Type="Bool">true</canskew>
+													<coloreffectid Type="String" xml:space="preserve">B21086E2-C1B3-11d2-B40D-00105A272D2A</coloreffectid>
+													<colorlightness Type="Short">0</colorlightness>
+													<copyrightRequired Type="Bool">false</copyrightRequired>
+													<customcolortable Type="ColorTable">
+														<ClrTableSize>255</ClrTableSize>
+														<clr xml:space="preserve">0xFF7D7D7D0xFFFFFFFF0xFF0000000x00FFFFFF0xFFD0D0D00xFFC0C0C00xFFB0B0B00xFFA0A0A00xFF9090900xFF8080800xFF7070700xFF6060600xFF5050500xFF4040400xFF3030300xFF2020200xFF1010100xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFF0000000xFFF5EFF30xFFEBDFE70xFFE1CFDB0xFFD7BFCF0xFFCDAFC30xFFC39FB70xFFB98FAB0xFFB080A00xFFA670940xFF9C60880xFF92507C0xFF8840700xFF7E30640xFF7420580xFF6A104C0xFF6000400xFF4800300xFF3000200xFFFFF7EF0xFFFFEFDF0xFFFFE8CF0xFFFFE0BF0xFFFFD8AF0xFFFFD09F0xFFFFC88F0xFFFFC1800xFFFFB9700xFFFFB1600xFFFFA9500xFFFFA1400xFFFF99300xFFFF92200xFFFF8A100xFFFF82000xFFFF72000xFFBF62000xFFEFF7EF0xFFDFEFDF0xFFCFE7CF0xFFBFDFBF0xFFAFD7AF0xFF9FCF9F0xFF8FC78F0xFF80C0800xFF70B8700xFF60B0600xFF50A8500xFF40A0400xFF3098300xFF2090200xFF1088100xFF0080000xFF0070000xFF0060000xFFEFFFFF0xFFDFFFFF0xFFCFFFFF0xFFBFFFFF0xFFAFFFFF0xFF9FFFFF0xFF8FFFFF0xFF80FFFF0xFF70FFFF0xFF60FFFF0xFF50FFFF0xFF40FFFF0xFF30FFFF0xFF20FFFF0xFF10FFFF0xFF00FFFF0xFF00DFDF0xFF00BFBF0xFFEFF1FF0xFFDFE3FF0xFFCFD5FF0xFFBFC7FF0xFFAFB9FF0xFF9FABFF0xFF8F9DFF0xFF8090FF0xFF7082FF0xFF6074FF0xFF5066FF0xFF4058FF0xFF304AFF0xFF203CFF0xFF102EFF0xFF0020FF0xFF001CDF0xFF0018BF0xFFF7EFFF0xFFEFDFFF0xFFE7CFFF0xFFDFBFFF0xFFD7AFFF0xFFCF9FFF0xFFC78FFF0xFFC080FF0xFFB870FF0xFFB060FF0xFFA850FF0xFFA040FF0xFF9830FF0xFF9020FF0xFF8810FF0xFF8000FF0xFF7000DF0xFF6000BF0xFF7C00E70xFF7800CF0xFF7400B70xFF7000A00xFF6C00880xFF6800700xFF6400580xFF670F1B0xFF8821300xFF9F31280xFFB041200xFFC351180xFFD762100xFFEB72080xFFDF82000xFFBF82000xFF9F81000xFF8081000xFF6081000xFF4081000xFF2080000xFF0090200xFF00A0400xFF00B0600xFF00C0800xFF00CF9F0xFF00DFBF0xFF00EFDF0xFF00E3FF0xFF00C7FF0xFF00ABFF0xFF0090FF0xFF0074FF0xFF0058FF0xFF003CFF0xFF101CFF0xFF2018FF0xFF3014FF0xFF3010FF0xFF500CFF0xFF6008FF0xFF7004FF0xFF5410380xFF4820300xFF3C30280xFF3040200xFF2450180xFF1860100xFF0C70080xFF0074200xFF0068400xFF005C600xFF0050800xFF00449F0xFF0038BF0xFF002CDF0xFF0C1CE70xFF1818CF0xFF2414B70xFF3010A00xFF3C0C880xFF4808700xFF5404580xFFDF92200xFFBFA1400xFF9FB1600xFF80C1800xFF60D09F0xFF40E0BF0xFF20EFDF0xFF10DFFF0xFF20BFFF0xFF309FFF0xFF4080FF0xFF5060FF0xFF6040FF0xFF7020FF0xFF9010DF0xFFA020BF0xFFB0319F0xFFC041800xFFCF51600xFFDF62400xFFEF72200xFF2633940xFF00007A0xFFD9CFFF0xFFC2CCFF0xFFA6C2F20xFF8FA6E30xFFB803000xFF479E300xFF7AB8690xFFA8CF9E0xFFCC73290xFFFF33120xFFE0A3910xFFB861400xFF9E47260xFF91F0FF0xFF66D9FF0xFF3DB8FF0xFF7F8F9E0xFF5761870xFF294A700xFF6169B80xFF007D000xFFE8C2B80xFF949CB20xFF3DA8E30xFF2938D90xFF00006E</clr>
+													</customcolortable>
+													<cutout Type="Bool">false</cutout>
+													<fillbackground Type="Bool">false</fillbackground>
+													<fliphorz Type="Bool">false</fliphorz>
+													<height Type="Long">11145</height>
+													<horizontalalignment Type="Short">1</horizontalalignment>
+													<horizontalstretching Type="Bool">true</horizontalstretching>
+													<importedGraphic Type="Bool">false</importedGraphic>
+													<keepinframe Type="Bool">false</keepinframe>
+													<outlinethickness Type="Short">100</outlinethickness>
+													<paletteid Type="String" xml:space="preserve">DAF33345-B6AB-11d2-B40D-00105A272D2A</paletteid>
+													<placementtype Type="Short">-18432</placementtype>
+													<presetcolorindex Type="Short">0</presetcolorindex>
+													<rasterbrightness Type="Short">0</rasterbrightness>
+													<rastercontrast Type="Short">0</rastercontrast>
+													<rastereffectid Type="String" xml:space="preserve">2B85A160-2B55-11d3-84B0-00105A0A7029</rastereffectid>
+													<rastergammacorrect Type="Short">100</rastergammacorrect>
+													<rasterhighintensitydetect Type="Short">0</rasterhighintensitydetect>
+													<rasterhistocontrast Type="Short">0</rasterhistocontrast>
+													<rasterhue Type="Short">0</rasterhue>
+													<rasterlowintensitydetect Type="Short">0</rasterlowintensitydetect>
+													<rastermosaic Type="Short">0</rastermosaic>
+													<rasterposterize Type="Short">0</rasterposterize>
+													<rastersaturation Type="Short">0</rastersaturation>
+													<rastersolarize Type="Short">0</rastersolarize>
+													<rasterstretchintensity Type="Short">0</rasterstretchintensity>
+													<rasterunderlay Type="Short">0</rasterunderlay>
+													<reversecolors Type="Bool">false</reversecolors>
+													<rotationangle Type="Float">0.000000</rotationangle>
+													<scale Type="Bool">true</scale>
+													<shapeeffectid Type="String" xml:space="preserve">6571FF4E-C1A5-11d2-B40D-00105A272D2A</shapeeffectid>
+													<skewangle Type="Float">0.000000</skewangle>
+													<specialeffectid Type="String" xml:space="preserve">E87A0FC1-18E4-11d3-B40D-00105A272D2A</specialeffectid>
+													<specialeffectvariationone Type="Short">4</specialeffectvariationone>
+													<specialeffectvariationthree Type="Short">-1</specialeffectvariationthree>
+													<specialeffectvariationtwo Type="Short">0</specialeffectvariationtwo>
+													<specialeffectvariationzero Type="Short">-1</specialeffectvariationzero>
+													<subtype Type="Long">0</subtype>
+													<universe Type="String" xml:space="preserve">00000000-0000-0000-0000-000000000000</universe>
+													<vertflip Type="Bool">false</vertflip>
+													<verticalalignment Type="Short">1</verticalalignment>
+													<verticalstretching Type="Bool">true</verticalstretching>
+													<visible Type="Bool">true</visible>
+													<width Type="Long">32708</width>
+													<xpos Type="Long">43645</xpos>
+													<ypos Type="Long">54427</ypos>
+												</Property>
+												<Aggregations>
+													<ID_TEXT_OBJ Index="0">
+														<ObjGUID xml:space="preserve">3F718197-C77C-464a-9C1C-E329C0E1A98E</ObjGUID>
+														<Property>
+															<PropCount>34</PropCount>
+															<bold Type="Bool">false</bold>
+															<cutout Type="Bool">false</cutout>
+															<extraletterspacing Type="Short">0</extraletterspacing>
+															<extralinespacing Type="Short">0</extralinespacing>
+															<extrawordspacing Type="Short">0</extrawordspacing>
+															<fitlettertoframe Type="Bool">true</fitlettertoframe>
+															<fliphorz Type="Bool">false</fliphorz>
+															<fontname Type="String" xml:space="preserve">Arial</fontname>
+															<fontwidth Type="Short">100</fontwidth>
+															<horizontalalignment Type="Short">1</horizontalalignment>
+															<horizontaljustified Type="Short">0</horizontaljustified>
+															<horizontalwrappingwidth Type="Long">32708</horizontalwrappingwidth>
+															<italic Type="Bool">false</italic>
+															<keepinframe Type="Bool">false</keepinframe>
+															<mergetag Type="String" xml:space="preserve"></mergetag>
+															<originalheight Type="Long">8952</originalheight>
+															<originalwidth Type="Long">29426</originalwidth>
+															<outlinethickness Type="Short">100</outlinethickness>
+															<pointsize Type="Short">77</pointsize>
+															<resolution Type="Short">10000</resolution>
+															<staggered Type="Bool">false</staggered>
+															<strikethrough Type="Bool">false</strikethrough>
+															<subtype Type="Long">6</subtype>
+															<text Type="String" xml:space="preserve">Testing</text>
+															<tilted Type="Bool">false</tilted>
+															<underline Type="Bool">false</underline>
+															<verticalalignment Type="Short">1</verticalalignment>
+															<verticaljustified Type="Short">0</verticaljustified>
+															<verticalorientation Type="Bool">false</verticalorientation>
+															<verticalwrappingheight Type="Long">11145</verticalwrappingheight>
+															<wacky Type="Bool">false</wacky>
+															<wordwrap Type="Bool">true</wordwrap>
+															<xpos Type="Long">0</xpos>
+															<ypos Type="Long">0</ypos>
+														</Property>
+														<Aggregations/>
+														<Associations/>
+													</ID_TEXT_OBJ>
+												</Aggregations>
+												<Associations/>
+											</ID_SITE>
+										</Aggregations>
+										<Associations/>
+									</ID_LAYER>
+								</Aggregations>
+								<ObjGUID xml:space="preserve">CD455FCA-FDD2-4887-B2D2-A175193A3460</ObjGUID>
+								<Property>
+									<PropCount>10</PropCount>
+									<backgroundcolor Type="Color" xml:space="preserve">0xFFFFFFFF</backgroundcolor>
+									<bordercolor Type="Color" xml:space="preserve">0x0000FFFF</bordercolor>
+									<height Type="Long">120000</height>
+									<resourceid Type="Long">0</resourceid>
+									<rotationangle Type="Float">0.000000</rotationangle>
+									<subtype Type="Long">0</subtype>
+									<travid Type="Long">0</travid>
+									<width Type="Long">120000</width>
+									<xpos Type="Long">0</xpos>
+									<ypos Type="Long">0</ypos>
+								</Property>
+								<Associations/>
+							</ID_FACE>
+						</Aggregations>
+						<Associations/>
+					</ID_CANVAS>
+				</Aggregations>
+				<Associations/>
+			</ID_DOCUMENT>
+		</Aggregations>
+		<Associations/>
+	</ID_PA2007_FILEHDR>
+</PADocumentRoot>
