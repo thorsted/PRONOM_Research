@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PADocument version="1.2" modelType="PASN" xmlns="http://printartist.novadevelopment.com/">
+  <Resource>
+    <GraphicData />
+  </Resource>
+  <GreetingCard>
+    <ProjectType>PosterSign</ProjectType>
+    <CardType>2</CardType>
+    <LayoutInch>4096</LayoutInch>
+    <DPI>96</DPI>
+    <PrintFlags>0</PrintFlags>
+    <HasOverlay>0</HasOverlay>
+    <GuideColor>0</GuideColor>
+    <GuideOuterDiameter>0</GuideOuterDiameter>
+    <GuideInnerDiameter>0</GuideInnerDiameter>
+    <Panel>
+      <LayoutWidth>34816</LayoutWidth>
+      <LayoutHeight>45056</LayoutHeight>
+    </Panel>
+  </GreetingCard>
+</PADocument>
